@@ -1,0 +1,10 @@
+[package]
+name = "argus-probe"
+version = "0.9.2"
+edition = "2021"
+description = "Lightweight Rust telemetry ring-buffer and rule evaluator inspired by Ray-lea/Argus"
+license = "AGPL-3.0-only"
+
+[[bin]]
+name = "argus-probe"
+path = "src/main.rs"
